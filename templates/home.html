@@ -1,0 +1,366 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}
+Home
+{% endblock %}
+
+{% block content %}
+
+
+<!---Hero Section-->
+<!-- Hero Section Start -->
+
+<section class="hero-section">
+
+    <div class="hero-overlay">
+
+        <div class="container hero-content">
+
+            <h1>Together, We Can Change Lives</h1>
+
+            <p>
+                Your kindness today can bring hope, health, and
+                happiness to someone in need.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="{% url 'donate' %}" class="btn btn-primary donate-btn">
+                    Donate Now
+                </a>
+
+                <a href="{% url 'volunteer' %}" class="btn btn-light volunteer-btn">
+                    Become a Volunteer
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Hero Section End -->
+
+<!-- Our Mission Section Start -->
+
+<section class="mission-section py-5">
+
+    <div class="container">
+
+        <div class="row justify-content-center">
+
+            <div class="col-lg-9 text-center">
+
+                <h2 class="mission-title">
+                    Our Mission
+                </h2>
+
+                <p class="mission-text">
+
+                    At HopeHands Foundation, our mission is to empower
+                    communities and transform lives through compassionate
+                    action and sustainable solutions. We are dedicated to
+                    providing essential resources, fostering education,
+                    and promoting well-being for those facing adversity.
+                    Together, we strive to build a brighter future,
+                    one hand at a time.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Our Mission Section End -->
+
+<!-- Our Causes Start -->
+
+<section class="causes-section py-5">
+
+    <div class="container">
+
+        <h2 class="text-center causes-title mb-5">
+            Our Causes
+        </h2>
+
+        <div class="row g-4">
+
+            <!-- Card 1 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="cause-card">
+
+                    <img src="{% static 'images/education.png' %}" class="img-fluid" alt="Education">
+
+                    <div class="p-4">
+
+                        <h5>Education for Children</h5>
+
+                        <p>
+                            Providing quality education and resources to
+                            underprivileged children, ensuring they have
+                            the opportunity to succeed.
+                        </p>
+
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="cause-card">
+
+                    <img src="{% static 'images/medical.png' %}" class="img-fluid" alt="Medical">
+
+                    <div class="p-4">
+
+                        <h5>Medical Support</h5>
+
+                        <p>
+                            Offering medical assistance and healthcare
+                            support to those in need.
+                        </p>
+
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="cause-card">
+
+                    <img src="{% static 'images/food.png' %}" class="img-fluid" alt="Food">
+
+                    <div class="p-4">
+
+                        <h5>Food & Shelter</h5>
+
+                        <p>
+                            Providing food, shelter and basic necessities
+                            to families facing hardship.
+                        </p>
+
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="cause-card">
+
+                    <img src="{% static 'images/disaster.png' %}" class="img-fluid" alt="Disaster">
+
+                    <div class="p-4">
+
+                        <h5>Disaster Relief</h5>
+
+                        <p>
+                            Responding quickly to disasters and providing
+                            immediate relief to affected communities.
+                        </p>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+        <div class="text-center mt-5">
+
+            <a href="{% url 'donate' %}" class="btn btn-primary donate-btn me-3">
+                Donate
+            </a>
+
+            <a href="#" class="btn btn-outline-primary px-4">
+                Learn More
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Our Causes End -->
+<!-- Impact Section Start -->
+
+<section class="impact-section py-5">
+
+    <div class="container">
+        
+        <div class="row justify-content-center g-4">
+            
+
+            <!-- Card 1 -->
+            <div class="col-md-4">
+                <div class="impact-card">
+
+                    <h3>10,000+</h3>
+
+                    <p>Lives Helped</p>
+
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-md-4">
+                <div class="impact-card">
+
+                    <h3>500+</h3>
+
+                    <p>Volunteers</p>
+
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-md-4">
+                <div class="impact-card">
+
+                    <h3>120+</h3>
+
+                    <p>Projects Completed</p>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Impact Section End -->
+
+<!-- Testimonials Section Start -->
+
+<section class="testimonial-section py-5">
+
+    <div class="container">
+
+        <h2 class="text-center testimonial-title mb-5">
+            Stories / Testimonials
+        </h2>
+
+        <div class="row g-4">
+
+            <!-- Testimonial 1 -->
+            <div class="col-md-6 col-lg-4">
+
+                <div class="testimonial-card">
+
+                    <div class="d-flex align-items-center mb-3">
+
+                        <img src="{% static 'images/person1.png' %}"
+                             class="testimonial-img"
+                             alt="Sophia Carter">
+
+                        <div class="ms-3">
+
+                            <h5 class="mb-1">Sophia Carter</h5>
+
+                            <small class="text-muted">
+                                2023-08-15
+                            </small>
+
+                        </div>
+
+                    </div>
+
+                    <p>
+                        HopeHands Foundation has truly made a difference in
+                        my life. Their support helped me get back on my feet
+                        during a difficult time.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Testimonial 2 -->
+            <div class="col-md-6 col-lg-4">
+
+                <div class="testimonial-card">
+
+                    <div class="d-flex align-items-center mb-3">
+
+                        <img src="{% static 'images/person2.png' %}"
+                             class="testimonial-img"
+                             alt="Ethan Bennett">
+
+                        <div class="ms-3">
+
+                            <h5 class="mb-1">Ethan Bennett</h5>
+
+                            <small class="text-muted">
+                                2023-07-22
+                            </small>
+
+                        </div>
+
+                    </div>
+
+                    <p>
+                        Volunteering with HopeHands has been an incredibly
+                        rewarding experience. Seeing the impact we make is
+                        truly inspiring.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Testimonial 3 -->
+            <div class="col-md-6 col-lg-4">
+
+                <div class="testimonial-card">
+
+                    <div class="d-flex align-items-center mb-3">
+
+                        <img src="{% static 'images/person3.png' %}"
+                             class="testimonial-img"
+                             alt="Olivia Hayes">
+
+                        <div class="ms-3">
+
+                            <h5 class="mb-1">Olivia Hayes</h5>
+
+                            <small class="text-muted">
+                                2023-06-10
+                            </small>
+
+                        </div>
+
+                    </div>
+
+                    <p>
+                        The dedication and compassion of HopeHands Foundation
+                        are unmatched. They are a beacon of hope for so many.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+<!-- Footer End -->
+
+{% endblock %}

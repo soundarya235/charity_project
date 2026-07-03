@@ -1,0 +1,164 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{% block title %}HopeHands Foundation{% endblock %}</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg py-2">
+
+    <div class="container">
+
+        <!-- Logo -->
+        <a class="navbar-brand d-flex align-items-center" href="{% url 'home' %}">
+            <i class="bi bi-bookmark-heart-fill me-2"></i>
+            HopeHands Foundation
+        </a>
+
+        <!-- Hamburger -->
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menu -->
+        <div class="collapse navbar-collapse" id="navbarMenu">
+
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                <li class="nav-item">
+                    <a class="nav-link {% if request.resolver_match.url_name == 'home' %}active{% endif %}"
+                       href="{% url 'home' %}">
+                        Home
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link {% if request.resolver_match.url_name == 'about' %}active{% endif %}"
+                       href="{% url 'about' %}">
+                        About Us
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link {% if request.resolver_match.url_name == 'causes' %}active{% endif %}"
+                       href="{% url 'causes' %}">
+                        Causes
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link {% if request.resolver_match.url_name == 'donate' %}active{% endif %}"
+                       href="{% url 'donate' %}">
+                        Donate
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link {% if request.resolver_match.url_name == 'volunteer' %}active{% endif %}"
+                       href="{% url 'volunteer' %}">
+                        Volunteer
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link {% if request.resolver_match.url_name == 'contact' %}active{% endif %}"
+                       href="{% url 'contact' %}">
+                        Contact
+                    </a>
+                </li>
+
+                <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+                    <a href="{% url 'donate' %}" class="btn donate-btn">
+                        Donate Now
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+
+    {% block content %}
+
+    {% endblock %}
+
+    <!-- Footer -->
+     <!-- Footer Start -->
+
+<footer class="footer-section">
+
+    <div class="container">
+
+        <!-- Footer Menu -->
+        <div class="row text-center footer-links">
+
+            <div class="col-6 col-md">
+                <a href="#">About Us</a>
+            </div>
+
+            <div class="col-6 col-md">
+                <a href="#">Our Programs</a>
+            </div>
+
+            <div class="col-6 col-md mt-3 mt-md-0">
+                <a href="#">Volunteer</a>
+            </div>
+
+            <div class="col-6 col-md mt-3 mt-md-0">
+                <a href="#">Donate</a>
+            </div>
+
+            <div class="col-12 col-md mt-3 mt-md-0">
+                <a href="#">Contact</a>
+            </div>
+
+        </div>
+
+        <!-- Social Icons -->
+
+        <div class="social-icons text-center">
+
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-twitter"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-linkedin"></i></a>
+
+        </div>
+
+        <!-- Copyright -->
+
+        <p class="copyright">
+
+            © 2024 HopeHands Foundation. All rights reserved.
+
+        </p>
+
+    </div>
+
+</footer>
+    
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

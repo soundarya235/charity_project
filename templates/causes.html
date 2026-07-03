@@ -1,0 +1,188 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+<section class="causes-section py-5">
+    <div class="container">
+
+        <h2 class="fw-bold">Our Causes</h2>
+
+        <p class="text-muted mb-5">
+            Explore the various initiatives and projects we are dedicated to
+            supporting. Your contribution can make a significant difference in
+            the lives of those in need.
+        </p>
+
+    </div>
+</section>
+<!-- Healthcare for Children Card -->
+<div class="causes-card mb-5">
+    <div class="row align-items-center">
+
+        <!-- Left Image -->
+        <div class="col-lg-5">
+            <img src="{% static 'images/causes/healthcare.png' %}"
+                 alt="Healthcare"
+                 class="img-fluid causes-image">
+        </div>
+
+        <!-- Right Content -->
+        <div class="col-lg-7">
+            <div class="causes-content p-4">
+
+                <h3 class="fw-bold mb-3">
+                    Healthcare for Children
+                </h3>
+
+                <p class="text-muted">
+                    Many children lack access to basic healthcare,
+                    leading to preventable diseases and suffering.
+                    We aim to bridge this gap by providing comprehensive
+                    medical support.
+                </p>
+
+                <p class="text-muted">
+                    Your donation will help provide essential medical care,
+                    including surgeries, treatments and rehabilitation,
+                    to children suffering from critical illnesses.
+                </p>
+
+                <div class="text-end mt-4">
+                    <a href="{% url 'donate' %}" class="btn btn-primary donate-btn">
+                        Donate for this cause
+                    </a>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- Education for All Card -->
+<div class="causes-card mb-5">
+    <div class="row align-items-center">
+        <div class="col-lg-5">
+            <img src="{% static 'images/causes/educationforall.png' %}"
+                 alt="Education"
+                 class="img-fluid causes-image">
+        </div>
+
+        <div class="col-lg-7">
+            <div class="causes-content p-4">
+
+                <h3 class="fw-bold mb-3">
+                    Education for All
+                </h3>
+
+                <p class="text-muted">
+                    Education is a fundamental right, yet many children are
+                    deprived of it due to poverty. We strive to provide quality
+                    education and resources to these children.
+                </p>
+
+                <p class="text-muted">
+                    Your support will fund educational programs, school
+                    supplies, and mentorship opportunities for
+                    underprivileged children, helping them achieve their
+                    full potential.
+                </p>
+
+                <div class="text-end mt-4">
+                    <a href="{% url 'donate' %}" class="btn btn-primary donate-btn">
+                        Donate for this cause
+                    </a>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- Poverty Relief Card -->
+<div class="causes-card mb-5">
+    <div class="row align-items-center">
+
+        <div class="col-lg-5">
+            <img src="{% static 'images/causes/poverty.png' %}"
+                 alt="Poverty Relief"
+                 class="img-fluid causes-image">
+        </div>
+
+        <div class="col-lg-7">
+            <div class="causes-content p-4">
+
+                <h3 class="fw-bold mb-3">
+                    Poverty Relief
+                </h3>
+
+                <p class="text-muted">
+                    Poverty affects millions, leading to hunger,
+                    homelessness, and lack of basic necessities. We work
+                    to alleviate poverty by providing essential resources
+                    and support.
+                </p>
+
+                <p class="text-muted">
+                    Your contribution will help us provide nutritious
+                    meals, clean water, and safe shelter to families
+                    struggling with poverty, ensuring their basic needs
+                    are met.
+                </p>
+
+                <div class="text-end mt-4">
+                    <a href="{% url 'donate' %}" class="btn btn-primary donate-btn">
+                        Donate for this cause
+                    </a>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- Environmental Sustainability Card -->
+<div class="causes-card mb-5">
+    <div class="row align-items-center">
+
+        <div class="col-lg-5">
+            <img src="{% static 'images/causes/Environment.png' %}"
+                 alt="Environment"
+                 class="img-fluid causes-image">
+        </div>
+
+        <div class="col-lg-7">
+            <div class="causes-content p-4">
+
+                <h3 class="fw-bold mb-3">
+                    Environmental Sustainability
+                </h3>
+
+                <p class="text-muted">
+                    Protecting our planet is crucial for future generations.
+                    We focus on environmental conservation and sustainability
+                    to ensure a healthier world for everyone.
+                </p>
+
+                <p class="text-muted">
+                    Your donation will support our efforts to protect the
+                    environment, promote sustainable practices, and raise
+                    awareness about climate change.
+                </p>
+
+                <div class="text-end mt-4">
+                    <a href="{% url 'donate' %}" class="btn btn-primary donate-btn">
+                        Donate for this cause
+                    </a>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}

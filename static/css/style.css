@@ -1,0 +1,1658 @@
+.navbar{
+    background:#ffffff;
+    border-bottom:1px solid #e9ecef;
+}
+/* Navbar Active Link */
+
+.navbar .nav-link{
+    color:#333;
+    font-weight:500;
+    margin:0 8px;
+    transition:0.3s;
+}
+
+.navbar .nav-link:hover{
+    color:#24469B;
+}
+
+.navbar .nav-link.active{
+    color:#24469B;
+    font-weight:700;
+    border-bottom:3px solid #24469B;
+    padding-bottom:5px;
+}
+.navbar-brand{
+    font-weight:700;
+    font-size:22px;
+}
+
+.nav-link{
+    color:#222 !important;
+    font-size:20px;
+    font-weight:600;
+    margin-left:18px;
+}
+
+.nav-link:hover{
+    color:#2349A6 !important;
+}
+
+.donate-btn{
+    background:#2349A6;
+    color:#fff;
+    border-radius:6px;
+    padding:8px 22px;
+    font-weight:600;
+}
+
+.donate-btn:hover{
+    background:#1b3b88;
+    color:#fff;
+}
+
+/* ===========================
+        HERO SECTION
+=========================== */
+
+.hero-section{
+
+    background-image: url("../images/hero.png");
+    background-size: cover;
+    background-position: center;
+
+    height: 700px;
+
+    position: relative;
+
+}
+
+.hero-overlay{
+
+    background: rgba(0,0,0,0.35);
+
+    width:100%;
+    height:100%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+}
+
+.hero-content{
+
+    text-align:center;
+    color:#fff;
+
+}
+
+.hero-content h1{
+
+    font-size:55px;
+    font-weight:700;
+    margin-bottom:15px;
+
+}
+
+.hero-content p{
+
+    font-size:22px;
+    max-width:700px;
+    margin:auto;
+    margin-bottom:30px;
+
+}
+
+.hero-buttons{
+
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+
+}
+
+.hero-buttons .btn{
+
+    padding:12px 28px;
+    font-size:18px;
+    font-weight:600;
+    border-radius:8px;
+
+}
+
+.volunteer-btn{
+
+    color:#222;
+}
+
+/* ======================
+      Responsive
+====================== */
+
+@media(max-width:768px){
+
+.hero-section{
+
+    height:430px;
+
+}
+
+.hero-content h1{
+
+    font-size:34px;
+
+}
+
+.hero-content p{
+
+    font-size:17px;
+    padding:0 20px;
+
+}
+
+.hero-buttons .btn{
+
+    width:220px;
+
+}
+
+}
+
+/* ===========================
+        OUR MISSION
+=========================== */
+
+.mission-section{
+
+    background:#ffffff;
+
+}
+
+.mission-title{
+
+    font-size:42px;
+    font-weight:700;
+    color:#1e293b;
+    margin-bottom:20px;
+
+}
+
+.mission-text{
+
+    font-size:18px;
+    color:#6c757d;
+    line-height:1.9;
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.mission-title{
+
+    font-size:30px;
+
+}
+
+.mission-text{
+
+    font-size:16px;
+    padding:0 12px;
+
+}
+
+}
+
+/* ===========================
+        OUR CAUSES
+=========================== */
+
+.causes-section{
+
+    background:#f8f9fa;
+
+}
+
+.causes-title{
+
+    font-size:42px;
+    font-weight:700;
+    color:#1e293b;
+
+}
+
+.cause-card{
+
+    background:#ffffff;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 4px 15px rgba(0,0,0,.08);
+    transition:.3s;
+
+    height:100%;
+
+}
+
+.cause-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.cause-card img{
+
+    width:100%;
+    height:200px;
+    object-fit:cover;
+
+}
+
+.cause-card h5{
+
+    font-weight:700;
+    margin-bottom:15px;
+
+}
+
+.cause-card p{
+
+    color:#6c757d;
+    line-height:1.8;
+    font-size:15px;
+
+}
+
+@media(max-width:768px){
+
+.causes-title{
+
+    font-size:30px;
+
+}
+
+.cause-card img{
+
+    height:220px;
+
+}
+
+}
+
+/* ===========================
+        IMPACT SECTION
+=========================== */
+
+.impact-section{
+
+    background:#ffffff;
+
+}
+
+.impact-card{
+
+    background:#f8f9fa;
+    padding:45px 20px;
+    border-radius:12px;
+    text-align:center;
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+    transition:0.3s;
+
+}
+
+.impact-card:hover{
+
+    transform:translateY(-6px);
+
+}
+
+.impact-card h3{
+
+    font-size:42px;
+    font-weight:700;
+    color:#2349A6;
+    margin-bottom:10px;
+
+}
+
+.impact-card p{
+
+    font-size:18px;
+    color:#555;
+    font-weight:500;
+    margin:0;
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .impact-card{
+
+        padding:35px 15px;
+
+    }
+
+    .impact-card h3{
+
+        font-size:32px;
+
+    }
+
+    .impact-card p{
+
+        font-size:16px;
+
+    }
+
+}
+
+/* ===========================
+      TESTIMONIALS
+=========================== */
+
+.testimonial-section{
+
+    background:#f8f9fa;
+
+}
+
+.testimonial-title{
+
+    font-size:42px;
+    font-weight:700;
+    color:#1e293b;
+
+}
+
+.testimonial-card{
+
+    background:#ffffff;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+    transition:.3s;
+    height:100%;
+
+}
+
+.testimonial-card:hover{
+
+    transform:translateY(-6px);
+
+}
+
+.testimonial-img{
+
+    width:65px;
+    height:65px;
+    border-radius:50%;
+    object-fit:cover;
+
+}
+
+.testimonial-card h5{
+
+    font-weight:700;
+    margin:0;
+
+}
+
+.testimonial-card p{
+
+    color:#555;
+    line-height:1.8;
+    margin-top:15px;
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.testimonial-title{
+
+    font-size:30px;
+
+}
+
+.testimonial-card{
+
+    padding:20px;
+
+}
+
+}
+
+/* ==========================
+        FOOTER
+========================== */
+
+.footer{
+
+    background:#fff;
+    padding:35px 0 20px;
+
+}
+
+.footer-links{
+
+    display:flex;
+    justify-content:center;
+    gap:35px;
+
+    list-style:none;
+    padding:0;
+    margin-bottom:20px;
+
+}
+
+.footer-links a{
+
+    text-decoration:none;
+    color:#222;
+    font-size:16px;
+    font-weight:500;
+    transition:.3s;
+
+}
+
+.footer-links a:hover{
+
+    color:#2349A6;
+
+}
+
+.footer-copy{
+
+    text-align:center;
+    color:#777;
+    font-size:15px;
+    margin:0;
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.footer-links{
+
+    flex-wrap:wrap;
+    gap:15px;
+
+}
+
+.footer-links a{
+
+    font-size:15px;
+
+}
+
+.footer{
+
+    padding:25px 0;
+
+}
+
+}
+
+/*==========================
+        FOOTER
+==========================*/
+
+.footer-section{
+
+    background:#e9edf5;
+    padding:55px 0 35px;
+    margin-top:80px;
+
+}
+
+.footer-links{
+
+    margin-bottom:35px;
+
+}
+
+.footer-links a{
+
+    text-decoration:none;
+    color:#5d6f8b;
+    font-size:20px;
+    font-weight:500;
+    transition:.3s;
+
+}
+
+.footer-links a:hover{
+
+    color:#2349A6;
+
+}
+
+.social-icons{
+
+    margin-bottom:30px;
+
+}
+
+.social-icons a{
+
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+
+    width:42px;
+    height:42px;
+
+    margin:0 10px;
+
+    border:2px solid #6b7c98;
+    border-radius:50%;
+
+    color:#6b7c98;
+    font-size:20px;
+
+    transition:.3s;
+
+}
+
+.social-icons a:hover{
+
+    background:#2349A6;
+    border-color:#2349A6;
+    color:#fff;
+
+}
+
+.copyright{
+
+    text-align:center;
+    color:#6b7c98;
+    font-size:20px;
+    margin:0;
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.footer-section{
+
+    padding:40px 0 25px;
+
+}
+
+.footer-links .col-6,
+.footer-links .col-12{
+
+    margin-bottom:20px;
+
+}
+
+.footer-links a{
+
+    font-size:18px;
+
+}
+
+.social-icons a{
+
+    width:38px;
+    height:38px;
+    font-size:18px;
+    margin:6px;
+
+}
+
+.copyright{
+
+    font-size:16px;
+
+}
+
+}
+
+/*==========================
+        ABOUT HEADER
+==========================*/
+
+.about-header{
+
+    background:#ffffff;
+    padding-top:60px;
+    padding-bottom:50px;
+
+}
+
+.about-title{
+
+    font-size:52px;
+    font-weight:700;
+    color:#222;
+    margin-bottom:25px;
+
+}
+
+.story-title{
+
+    font-size:34px;
+    font-weight:600;
+    margin-bottom:20px;
+    color:#222;
+
+}
+
+.story-text{
+
+    font-size:20px;
+    line-height:2;
+    color: black;
+    max-width:1050px;
+    margin:auto;
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.about-title{
+
+    font-size:38px;
+
+}
+
+.story-title{
+
+    font-size:26px;
+
+}
+
+.story-text{
+
+    font-size:16px;
+    line-height:1.8;
+
+}
+
+}
+
+
+
+/*==========================
+      STORY IMAGE
+==========================*/
+
+.story-image-section{
+    padding:40px 0 60px;
+}
+
+.story-image{
+    width:80%;
+    max-width:900px;
+    height:auto;
+    display:block;
+    margin:0 auto;
+}
+/* Responsive */
+
+@media(max-width:768px){
+
+.story-image{
+
+    height:250px;
+
+}
+
+}
+
+/*==========================
+      VISION SECTION
+==========================*/
+
+.vision-section{
+
+    padding:70px 0;
+    background:#fff;
+
+}
+
+.vision-title{
+
+    font-size:42px;
+    font-weight:700;
+    color:#222;
+    margin-bottom:25px;
+
+}
+
+.vision-text{
+
+    font-size:18px;
+    line-height:2;
+    color: black;
+    max-width:1000px;
+    margin:auto;
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.vision-section{
+
+    padding:50px 20px;
+    
+
+}
+
+.vision-title{
+
+    font-size:32px;
+
+}
+
+.vision-text{
+
+    font-size:16px;
+    line-height:1.8;
+
+}
+
+}
+
+
+
+/*==========================
+      OUR VALUES
+==========================*/
+
+.values-section{
+    padding:80px 0;
+    background:#fff;
+}
+
+.values-title{
+    font-size:40px;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+.value-card{
+    background:#fff;
+    border:1px solid #ddd;
+    border-radius:12px;
+    padding:25px;
+    min-height:220px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    transition:all .3s ease;
+}
+
+.value-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 12px 25px rgba(0,0,0,.15);
+}
+
+.value-icon{
+    font-size:28px;
+    color:#2f5fd0;
+    margin-bottom:15px;
+}
+
+.value-card h4{
+    font-size:24px;
+    font-weight:700;
+    margin-bottom:15px;
+}
+
+.value-card p{
+    color:#6c757d;
+    line-height:1.7;
+}
+
+@media(max-width:768px){
+
+.values-title{
+
+    font-size:32px;
+
+}
+
+.value-icon{
+
+    font-size:45px;
+
+}
+
+}
+
+/*==========================
+        OUR TEAM
+==========================*/
+
+.team-section{
+    padding:80px 0;
+    background:#fff;
+}
+
+.team-title{
+    font-size:40px;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+.team-card{
+    transition:0.3s;
+}
+
+.team-card:hover{
+    transform:translateY(-8px);
+}
+
+.team-img{
+    width:180px;
+    height:180px;
+    object-fit:cover;
+    border-radius:50%;
+    margin-bottom:20px;
+    border:6px solid #f3f4f6;
+    transition:0.3s;
+}
+
+.team-card:hover .team-img{
+    transform:scale(1.05);
+}
+
+.team-card h4{
+    font-size:24px;
+    font-weight:700;
+    margin-bottom:8px;
+}
+
+.designation{
+    color:#6c757d;
+    font-size:16px;
+    line-height:1.6;
+}
+
+@media (max-width:768px){
+
+.team-title{
+    font-size:32px;
+}
+
+.team-img{
+    width:150px;
+    height:150px;
+}
+
+}
+
+/* ===========================
+   Causes Page
+=========================== */
+
+.causes-section{
+    padding:60px 0;
+}
+
+.causes-section h2{
+    font-size:48px;
+    font-weight:700;
+    color:#222;
+    margin-bottom:10px;
+}
+
+.causes-section p{
+    font-size:18px;
+    color:#6c757d;
+    max-width:950px;
+    margin-bottom:40px;
+    line-height:1.6;
+}
+
+/* ===========================
+   Cause Card
+=========================== */
+
+.causes-card{
+    background:#fff;
+    border:1px solid #ddd;
+    border-radius:8px;
+    box-shadow:0 2px 8px rgba(0,0,0,.08);
+    padding:10px;
+    margin-bottom:40px;
+    min-height:360px; 
+}
+
+.causes-card .row{
+    align-items:center;
+}
+
+/* Image */
+
+.causes-image {
+    width: 100%;
+    height: 500px; /* Neenga height-ai fix panna, athu cut aagum */
+    object-fit: cover; /* Ithu image-ai stretch pannama, cut aaguma pathukkum */
+    object-position: center; /* Image-oda center portion-ai mattum kaatum */
+    border-radius: 8px;
+}
+/* Content */
+
+.causes-content{
+    display:flex;
+    flex-direction:column;
+    height:380px;
+    padding-left:25px;
+    min-height:320px;
+}
+
+.causes-content h3{
+    font-size:22px;
+    font-weight:700;
+    margin-bottom:20px;
+    color:#222;
+}
+
+.causes-content p{
+    font-size:17px;
+    color:#666;
+    line-height:1.7;
+    margin-bottom:12px;
+    max-width:100%;
+}
+
+/* Button */
+
+.btn-area{
+    margin-top:auto;
+    text-align:right;
+}
+
+.donate-btn{
+    background:#24469B;
+    color:#fff;
+    padding:12px 30px;
+    border-radius:6px;
+    font-weight:600;
+    border:none;
+}
+
+.donate-btn:hover{
+    background:#1d3c88;
+    color:#fff;
+}
+
+/* Responsive */
+
+@media(max-width:991px){
+
+    .causes-content{
+        height:auto;
+        padding-left:0;
+        margin-top:20px;
+    }
+
+    .causes-img{
+        height:auto;
+    }
+
+    .btn-area{
+        text-align:left;
+        margin-top:20px;
+    }
+
+}
+
+/* Amount Buttons */
+
+.donation-buttons{
+    display:flex;
+    gap:12px;
+}
+
+.amount-btn{
+    width:90px;
+    height:42px;
+    border:1px solid #ddd;
+    background:#f5f5f5;
+    border-radius:8px;
+    font-weight:600;
+    box-shadow:0 2px 6px rgba(0,0,0,.12);
+}
+
+.amount-btn:hover{
+    background:#24469B;
+    color:#fff;
+}
+
+/* Select Box */
+
+.cause-select{
+    width:450px;
+    height:55px;
+}
+
+/* Donate Button */
+
+.donate-secure-btn{
+    background:#24469B;
+    color:#fff;
+    font-size:20px;
+    font-weight:600;
+    padding:12px 32px;
+    border-radius:8px;
+    border:none;
+    box-shadow:0 3px 8px rgba(0,0,0,.2);
+}
+
+.donate-secure-btn:hover{
+    background:#1d3c88;
+    color:#fff;
+}
+
+.secure-text{
+    font-size:18px;
+    color:#667085;
+    margin-top:18px;
+}
+
+
+/* ===========================
+   Donation Success Page
+=========================== */
+
+.success-section{
+    padding:70px 0;
+}
+
+.success-banner{
+    width:100%;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,.12);
+}
+
+.success-title{
+    font-size:46px;
+    font-weight:700;
+    color:#1d1d1d;
+}
+
+.success-subtitle{
+    font-size:22px;
+    color:#666;
+    margin-top:20px;
+}
+
+.impact-title{
+    font-size:34px;
+    font-weight:700;
+    margin-bottom:15px;
+}
+
+.impact-text{
+    font-size:20px;
+    color:#555;
+    line-height:1.8;
+}
+
+/* ===========================
+   Impact Cards
+=========================== */
+
+.impact-card{
+    background:#fff;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,.12);
+    overflow:hidden;
+    transition:.3s;
+    height:100%;
+}
+
+.impact-card:hover{
+    transform:translateY(-5px);
+}
+
+.impact-img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.impact-card h5{
+    font-size:20px;
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+.impact-card p{
+    color:#4CAF50;
+    font-size:16px;
+    line-height:1.5;
+}
+
+/* ===========================
+   CTA Section
+=========================== */
+
+.cta-section{
+    padding:60px 0;
+}
+
+.donate-again-btn{
+    background:#24469B;
+    color:#fff;
+    padding:12px 28px;
+    border-radius:8px;
+    font-weight:600;
+}
+
+.donate-again-btn:hover{
+    background:#1b3579;
+    color:#fff;
+}
+
+.share-btn{
+    border:2px solid #24469B;
+    color:#24469B;
+    padding:12px 28px;
+    border-radius:8px;
+    font-weight:600;
+}
+
+.share-btn:hover{
+    background:#24469B;
+    color:#fff;
+}
+
+/* ===========================
+   Stay Connected
+=========================== */
+
+.stay-connected{
+    padding:60px 0;
+}
+
+.subscribe-input{
+    height:55px;
+    border-radius:8px;
+}
+
+.subscribe-btn{
+    height:55px;
+    padding:0 30px;
+    background:#24469B;
+    color:#fff;
+    border-radius:8px;
+}
+
+.subscribe-btn:hover{
+    background:#1b3579;
+    color:#fff;
+}
+
+.volunteer-btn{
+    background:#28a745;
+    color:#fff;
+    padding:12px 30px;
+    border-radius:8px;
+    font-weight:600;
+}
+
+.volunteer-btn:hover{
+    background:#218838;
+    color:#fff;
+}
+
+
+/* ===========================
+   Volunteer Page
+=========================== */
+
+.volunteer-hero{
+    padding:80px 0;
+    text-align:center;
+}
+
+.volunteer-title{
+    font-size:52px;
+    font-weight:700;
+    color:#222;
+}
+
+.volunteer-subtitle{
+    font-size:20px;
+    color:#666;
+    max-width:750px;
+    margin:20px auto;
+    line-height:1.7;
+}
+
+.join-btn{
+    background:#24469B;
+    color:#fff;
+    padding:12px 30px;
+    border-radius:8px;
+    font-weight:600;
+}
+
+.join-btn:hover{
+    background:#1d3c88;
+    color:#fff;
+}
+
+.volunteer-hero{
+    padding:40px 0;
+}
+
+.vol-hero-banner{
+    position:relative;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.vol-hero-banner img{
+    width:100%;
+    height:650px;
+    object-fit:cover;
+}
+
+.vol-hero-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:rgba(0,0,0,.25);
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    color:#fff;
+
+}
+
+.vol-hero-overlay h1{
+
+    font-size:58px;
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
+}
+
+.vol-hero-overlay p{
+
+    font-size:20px;
+
+    margin-bottom:30px;
+
+}
+
+.vol-hero-btn{
+
+    background:#24469B;
+
+    color:#fff;
+
+    padding:14px 34px;
+
+    font-weight:600;
+
+}
+
+
+/* ===========================
+   Volunteer Introduction
+=========================== */
+
+.volunteer-intro{
+    padding:70px 0;
+}
+
+.vol-intro-title{
+    font-size:40px;
+    font-weight:700;
+    color:#222;
+    margin-bottom:20px;
+}
+
+.vol-intro-text{
+    font-size:20px;
+    line-height:1.8;
+    color:#555;
+    margin-bottom:40px;
+}
+
+.volunteer-image{
+    width:100%;
+    height:520px;
+    object-fit:cover;
+    border-radius:10px;
+    box-shadow:0 3px 12px rgba(0,0,0,.12);
+}
+
+/* ===========================
+   Ways You Can Help
+=========================== */
+
+.vol-help-section{
+    padding:60px 0;
+}
+
+.vol-help-title{
+    font-size:34px;
+    font-weight:700;
+    color:#222;
+}
+
+.vol-help-card{
+
+    background:#fff;
+
+    border-radius:8px;
+
+    height:90px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    font-weight:700;
+
+    box-shadow:0 2px 8px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+    cursor:pointer;
+
+}
+
+.vol-help-card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+/* Individual Colors */
+
+.vol-education-card{
+    border:2px solid #2F55D4;
+    color:#2F55D4;
+}
+
+.vol-medical-card{
+    border:2px solid #28A745;
+    color:#28A745;
+}
+
+.vol-food-card{
+    border:2px solid #FF9800;
+    color:#FF9800;
+}
+
+.vol-event-card{
+    border:2px solid #D633FF;
+    color:#D633FF;
+}
+
+.vol-online-card{
+    border:2px solid #0D6EFD;
+    color:#0D6EFD;
+}
+
+.vol-help-card h6{
+    font-size:18px;
+    font-weight:700;
+    margin:0;
+    line-height:1.4;
+}
+
+
+/* ===========================
+   Volunteer Form
+=========================== */
+
+.volunteer-form-section{
+    padding:70px 0;
+}
+
+.vol-form-title{
+    font-size:34px;
+    font-weight:700;
+    color:#222;
+}
+
+.volunteer-input{
+    height:58px;
+    border-radius:8px;
+    border:1px solid #ddd;
+    box-shadow:0 2px 6px rgba(0,0,0,.08);
+    font-size:16px;
+}
+
+.volunteer-submit-btn{
+    background:#24469B;
+    color:#fff;
+    padding:12px 34px;
+    border-radius:8px;
+    font-size:18px;
+    font-weight:600;
+    border:none;
+}
+
+.volunteer-submit-btn:hover{
+    background:#1d3c88;
+    color:#fff;
+}
+
+.volunteer-note{
+    font-size:17px;
+    color:#6c757d;
+}
+
+
+/* ===========================
+   CONTACT PAGE
+=========================== */
+
+.contact-section{
+    padding:70px 0;
+}
+
+/* Heading */
+
+.contact-title{
+    font-size:42px;
+    font-weight:700;
+    color:#222;
+}
+
+/* Contact Cards */
+
+.contact-card{
+
+    background:#fff;
+
+    border:1px solid #ddd;
+
+    border-radius:8px;
+
+    padding:18px;
+
+    text-align:center;
+
+    box-shadow:0 3px 10px rgba(0,0,0,.12);
+
+    transition:.3s;
+
+}
+
+.contact-card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.contact-card h5{
+
+    margin:0;
+
+    font-size:22px;
+
+    font-weight:600;
+
+}
+
+/* Google Map */
+
+.map-section{
+
+    border-radius:8px;
+
+    overflow:hidden;
+
+    box-shadow:0 3px 12px rgba(0,0,0,.15);
+
+}
+
+/* Support */
+
+.support-section{
+
+    margin-top:50px;
+
+}
+
+.support-section h2{
+
+    font-size:40px;
+
+    font-weight:700;
+
+    margin-bottom:15px;
+
+}
+
+.support-text{
+
+    font-size:19px;
+
+    color:#555;
+
+    line-height:1.8;
+
+    margin-bottom:35px;
+
+}
+
+/* Support Cards */
+
+.support-card{
+
+    background:#fff;
+
+    border-radius:8px;
+
+    padding:18px;
+
+    text-align:center;
+
+    font-weight:600;
+
+    box-shadow:0 3px 10px rgba(0,0,0,.10);
+
+    transition:.3s;
+
+}
+
+.support-card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+/* Colors */
+
+.green{
+
+    border:2px solid #28a745;
+
+    color:#28a745;
+
+}
+
+.blue{
+
+    border:2px solid #0d6efd;
+
+    color:#0d6efd;
+
+}
+
+.red{
+
+    border:2px solid #dc3545;
+
+    color:#dc3545;
+
+}
+
+.support-card h4{
+
+    margin:0;
+
+    font-size:22px;
+
+    font-weight:700;
+
+}
+
+/* Responsive */
+
+@media(max-width:991px){
+
+.contact-title{
+
+font-size:34px;
+
+}
+
+.contact-card{
+
+margin-bottom:15px;
+
+}
+
+.support-section h2{
+
+font-size:32px;
+
+}
+
+.support-card{
+
+margin-bottom:20px;
+
+}
+
+}

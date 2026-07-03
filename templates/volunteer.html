@@ -1,0 +1,200 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+<section class="volunteer-hero">
+
+    <div class="container">
+
+        <div class="vol-hero-banner">
+
+            <img src="{% static 'images/image2.png' %}"
+                 class="img-fluid w-100"
+                 alt="Volunteer Banner">
+
+            <div class="vol-hero-overlay">
+
+                <h1>Be the Change. Become a Volunteer.</h1>
+
+                <p>
+                    Your time, skills, and compassion can bring real
+                    change to lives that need support.
+                </p>
+
+                <a href="#volunteer-form"
+                   class="btn vol-hero-btn">
+                    Join as a Volunteer
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="container py-5">
+
+    <h2 class="mb-4">Volunteer Program Introduction</h2>
+
+    <p>
+        At HopeHands Foundation, volunteers are the heart of everything we do.
+        Whether you have time, skills, or simply a kind heart, your contribution
+        can help us reach more lives and create lasting impact.
+    </p>
+
+</section>
+
+<!-- Volunteer Introduction -->
+<section class="volunteer-intro py-5">
+
+    <div class="container">
+
+        <h2 class="vol-intro-title">
+            Volunteer Program Introduction
+        </h2>
+
+        <p class="vol-intro-text">
+            At HopeHands Foundation, volunteers are the heart of everything we do.
+            Whether you have time, skills, or simply a kind heart, your contribution
+            can help us reach more lives and create lasting impact.
+        </p>
+
+        <!-- Volunteer Image -->
+
+        <div class="mt-5">
+
+            <img src="{% static 'images/image1.png' %}"
+                 class="img-fluid volunteer-image"
+                 alt="Volunteer Team">
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Ways You Can Help -->
+<section class="vol-help-section py-5">
+
+    <h2 class="vol-help-title mb-4">
+        Ways You Can Help
+    </h2>
+
+    <div class="row g-3">
+
+        <!-- Card 1 -->
+        <div class="col-lg col-md-6">
+            <div class="vol-help-card vol-education-card">
+                <h6>🎓 Education<br>Support</h6>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-lg col-md-6">
+            <div class="vol-help-card vol-medical-card">
+                <h6>🩺 Medical<br>Assistance</h6>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-lg col-md-6">
+            <div class="vol-help-card vol-food-card">
+                <h6>🍲 Food<br>Distribution</h6>
+            </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="col-lg col-md-6">
+            <div class="vol-help-card vol-event-card">
+                <h6>📅 Event<br>Coordination</h6>
+            </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="col-lg col-md-6">
+            <div class="vol-help-card vol-online-card">
+                <h6>🌐 Online /<br>Remote Volunteering</h6>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Join Our Volunteer Community -->
+<section class="volunteer-form-section py-5" id="volunteer-form">
+
+    <div class="container">
+
+        <h2 class="vol-form-title mb-4">
+            Join Our Volunteer Community
+        </h2>
+
+        <form>
+
+            <!-- Full Name -->
+            <div class="mb-3">
+                <input type="text"
+                       class="form-control volunteer-input"
+                       placeholder="Full Name">
+            </div>
+
+            <!-- Email -->
+            <div class="mb-3">
+                <input type="email"
+                       class="form-control volunteer-input"
+                       placeholder="Email Address">
+            </div>
+
+            <!-- Phone -->
+            <div class="mb-3">
+                <input type="tel"
+                       class="form-control volunteer-input"
+                       placeholder="Phone Number">
+            </div>
+
+            <!-- Area of Interest -->
+            <div class="mb-3">
+                <select class="form-select volunteer-input">
+                    <option selected>Area of Interest</option>
+                    <option>Education Support</option>
+                    <option>Medical Assistance</option>
+                    <option>Food Distribution</option>
+                    <option>Event Coordination</option>
+                    <option>Online / Remote Volunteering</option>
+                </select>
+            </div>
+
+            <!-- Availability -->
+            <div class="mb-4">
+                <select class="form-select volunteer-input">
+                    <option selected>Availability</option>
+                    <option>Weekdays</option>
+                    <option>Weekends</option>
+                    <option>Full Time</option>
+                    <option>Part Time</option>
+                </select>
+            </div>
+
+            <!-- Button -->
+            <div class="text-center">
+                <button type="submit" class="btn volunteer-submit-btn">
+                    Become a Volunteer
+                </button>
+            </div>
+
+            <!-- Message -->
+            <p class="text-center volunteer-note mt-4">
+                We respect your time and privacy. Our team will contact you soon.
+            </p>
+
+        </form>
+
+    </div>
+
+</section>
+{% endblock %}

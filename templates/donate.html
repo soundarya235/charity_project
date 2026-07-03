@@ -1,0 +1,89 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+<section class="donate-section py-5">
+    <div class="container">
+
+        <h2 class="donate-title">Make a Difference Today</h2>
+
+        <p class="donate-text">
+            Your generous donation will help us continue our mission to support
+            communities in need. Choose an amount below or enter a custom amount
+            to make a secure donation.
+        </p>
+
+        <h3 class="mt-5 mb-4">Donor Information</h3>
+
+        <form>
+
+            <div class="mb-4">
+                <input type="text"
+                       class="form-control donate-input"
+                       placeholder="Name">
+            </div>
+
+            <div class="mb-4">
+                <input type="email"
+                       class="form-control donate-input"
+                       placeholder="Email">
+            </div>
+
+            <div class="mb-5">
+                <input type="text"
+                       class="form-control donate-input"
+                       placeholder="Address">
+            </div>
+
+            
+
+        </form>
+        <div class="row align-items-end mt-5">
+
+    <!-- Left Side -->
+    <div class="col-lg-6">
+
+        <h3 class="mb-4">Select Donation Amount</h3>
+
+        <div class="donation-buttons mb-3">
+            <button type="button" class="btn amount-btn">₹500</button>
+            <button type="button" class="btn amount-btn">₹1000</button>
+        </div>
+
+        <div class="donation-buttons mb-4">
+            <button type="button" class="btn amount-btn">₹2000</button>
+            <button type="button" class="btn amount-btn">Custom</button>
+        </div>
+
+        <select class="form-select donate-input cause-select">
+            <option selected>Select a Cause</option>
+            <option>Healthcare for Children</option>
+            <option>Education for All</option>
+            <option>Poverty Relief</option>
+            <option>Environmental Sustainability</option>
+        </select>
+
+    </div>
+
+    <!-- Right Side -->
+    <div class="col-lg-6 text-center">
+
+        <a href="{% url 'donation_success' %}" class="btn donate-secure-btn">
+            Donate Securely
+        </a>
+
+        <p class="secure-text mt-3">
+            Your donation is safe with us. We use secure payment processing.
+        </p>
+
+    </div>
+
+</div>
+        
+
+    </div>
+    
+</section>
+
+{% endblock %}

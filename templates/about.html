@@ -1,0 +1,249 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}
+About Us
+{% endblock %}
+
+{% block content %}
+
+<!-- About Header -->
+
+<section class="about-header py-5">
+
+    <div class="container">
+
+        <div class="row justify-content-center">
+
+            <div class="col-lg-10 text-center">
+
+                <h1 class="about-title">
+                    About Us
+                </h1>
+
+                <h3 class="story-title">
+                    Our Story
+                </h3>
+
+                <p class="story-text">
+
+                    HopeHands Foundation was established in 2010 by Sarah Johnson and David Lee, two individuals driven by a shared vision of creating a world where every person has access to basic necessities and opportunities for a better life. Their journey began with a small community project, addressing immediate needs such as food and shelter for underprivileged families. Over the years, their dedication and the support of countless volunteers and donors have transformed HopeHands into a leading organization, impacting thousands of lives across various communities.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+    
+
+</section>
+<section class="story-image-section">
+
+    <div class="container text-center">
+
+        <img src="{% static 'images/about-story.png' %}"
+             alt="Our Story"
+             class="story-image img-fluid">
+
+    </div>
+
+</section>
+
+<!-- =========================
+      Vision & Mission
+========================= -->
+
+<section class="vision-section mt-4">
+
+    <div class="container">
+
+        <div class="row justify-content-center">
+
+            <div class="col-lg-10 text-center">
+
+                <h2 class="vision-title">
+                    Vision & Mission
+                </h2>
+
+                <p class="vision-text">
+
+                    Our vision is to build a world where every individual has
+                    the opportunity to thrive, free from poverty and injustice.
+
+                    We strive to empower communities, ensuring access to
+                    essential resources and fostering sustainable development.
+
+                    Our mission is to mobilize resources, engage volunteers,
+                    and collaborate with partners to deliver impactful
+                    programs that address the root causes of poverty and
+                    inequality.
+
+                    We are committed to transparency, accountability,
+                    and the ethical use of all resources entrusted to us.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- =========================
+      Our Values
+========================= -->
+
+<section class="values-section">
+
+    <div class="container">
+
+        <h2 class="text-center values-title">
+            Our Values
+        </h2>
+
+        <div class="row mt-5 g-4">
+
+            <!-- Card 1 -->
+            <div class="col-lg-4 col-md-6">
+
+                <div class="value-card" data-aos="fade-up">
+
+                    <i class="bi bi-heart-fill value-icon"></i>
+
+                    <h4>Compassion</h4>
+
+                    <p>
+                        We believe in showing kindness and empathy to every
+                        individual, ensuring dignity and respect in all our
+                        interactions.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-lg-4 col-md-6">
+
+                <div class="value-card" data-aos="fade-up" data-aos-delay="200">
+
+                    <i class="bi bi-people-fill value-icon"></i>
+
+                    <h4>Collaboration</h4>
+
+                    <p>
+                        We work together with communities, volunteers and
+                        partners to create meaningful and lasting impact.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-lg-4 col-md-6">
+
+                <div class="value-card" data-aos="fade-up" data-aos-delay="400">
+
+                    <i class="bi bi-shield-check value-icon"></i>
+
+                    <h4>Integrity</h4>
+
+                    <p>
+                        We are committed to transparency, accountability
+                        and ethical practices in everything we do.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- =========================
+      Our Team
+========================= -->
+
+<section class="team-section">
+
+    <div class="container">
+
+        <h2 class="text-center team-title">
+            Our Team
+        </h2>
+
+        <div class="row justify-content-center mt-5 g-5">
+
+            <!-- Team Member 1 -->
+            <div class="col-lg-4 col-md-6 text-center">
+
+                <div class="team-card" data-aos="zoom-in">
+
+                    <img src="{% static 'images/person1.png' %}"
+                         class="team-img"
+                         alt="Sarah Johnson">
+
+                    <h4>Sarah Johnson</h4>
+
+                    <p class="designation">
+                        Co-Founder & Executive Director
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Team Member 2 -->
+            <div class="col-lg-4 col-md-6 text-center">
+
+                <div class="team-card"
+                     data-aos="zoom-in"
+                     data-aos-delay="200">
+
+                    <img src="{% static 'images/person2.png' %}"
+                         class="team-img"
+                         alt="David Lee">
+
+                    <h4>David Lee</h4>
+
+                    <p class="designation">
+                        Co-Founder & Program Director
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Team Member 3 -->
+            <div class="col-lg-4 col-md-6 text-center">
+
+                <div class="team-card"
+                     data-aos="zoom-in"
+                     data-aos-delay="400">
+
+                    <img src="{% static 'images/person3.png' %}"
+                         class="team-img"
+                         alt="Emily Carter">
+
+                    <h4>Emily Carter</h4>
+
+                    <p class="designation">
+                        Volunteer Coordinator
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+{% endblock %}

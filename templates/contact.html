@@ -1,0 +1,110 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+<section class="contact-section py-5">
+
+    <div class="container">
+
+        <!-- Heading -->
+
+        <h2 class="text-center contact-title mb-5">
+            Get in Touch With Us
+        </h2>
+
+        <!-- Contact Cards -->
+
+        <div class="row justify-content-center g-4 mb-5">
+
+            <div class="col-lg-3 col-md-4">
+                <div class="contact-card">
+                    <h5>✉ support@hopehands.org</h5>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4">
+                <div class="contact-card">
+                    <h5>📞 +91 98765 43210</h5>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4">
+                <div class="contact-card">
+                    <h5>📍 Chennai, India</h5>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Google Map -->
+
+        <div class="map-section mb-5">
+
+            <iframe
+                src="https://www.google.com/maps?q=Chennai&output=embed"
+                width="100%"
+                height="550"
+                style="border:0;border-radius:8px;"
+                allowfullscreen=""
+                loading="lazy">
+            </iframe>
+
+        </div>
+
+        <!-- Support -->
+
+        <div class="support-section">
+
+            <h2 class="fw-bold mb-3">
+                Support & Trust
+            </h2>
+
+            <p class="support-text mb-4">
+                We believe in transparency, trust, and people-powered change.
+                Every volunteer helps us move closer to a better future.
+            </p>
+
+            <div class="row g-3">
+
+                <!-- Card -->
+
+                <div class="col-lg-4">
+
+                    <div class="support-card green">
+
+                        <h4>🛡 Trusted by Volunteers</h4>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-4">
+
+                    <div class="support-card blue">
+
+                        <h4>👥 Community Support</h4>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-4">
+
+                    <div class="support-card red">
+
+                        <h4>❤ Making a Difference</h4>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

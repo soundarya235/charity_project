@@ -1,0 +1,174 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+<section class="success-section py-5">
+
+    <div class="container">
+
+        <!-- Hero Image -->
+        <img src="{% static 'images/thankyou-banner.png' %}"
+             class="img-fluid success-banner mb-5"
+             alt="Thank You">
+
+        <!-- Heading -->
+
+        <h2 class="success-title text-center">
+            Thank You for Making a Difference ❤️
+        </h2>
+
+        <p class="success-subtitle text-center">
+            Your kindness has brought hope, care, and support to those who need it the most.
+        </p>
+
+        <!-- Impact -->
+
+        <div class="mt-5">
+
+            <h3 class="impact-title">
+                Your Impact
+            </h3>
+
+            <p class="impact-text">
+                Your generous donation will directly support our mission to provide essential resources and opportunities to underserved communities.
+                It will help us deliver critical services, empower individuals, and foster sustainable change.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- Impact Cards -->
+<div class="row mt-5">
+
+    <!-- Card 1 -->
+    <div class="col-lg-4 col-md-6 mb-4">
+        <div class="impact-card">
+
+            <img src="{% static 'images/edu.png' %}"
+                 class="img-fluid impact-img"
+                 alt="Education">
+
+            <div class="p-3">
+
+                <h5>Educated a child for a month</h5>
+
+                <p>
+                    Your contribution ensures a child receives
+                    quality education for an entire month.
+                </p>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col-lg-4 col-md-6 mb-4">
+        <div class="impact-card">
+
+            <img src="{% static 'images/edu1.png' %}"
+                 class="img-fluid impact-img"
+                 alt="Meals">
+
+            <div class="p-3">
+
+                <h5>Provided meals for families</h5>
+
+                <p>
+                    Your donation helps provide nutritious
+                    meals to families in need.
+                </p>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-lg-4 col-md-6 mb-4">
+        <div class="impact-card">
+
+            <img src="{% static 'images/edu2.png' %}"
+                 class="img-fluid impact-img"
+                 alt="Healthcare">
+
+            <div class="p-3">
+
+                <h5>Supported basic healthcare</h5>
+
+                <p>
+                    Your support aids in delivering essential
+                    healthcare services to those without access.
+                </p>
+
+            </div>
+
+        </div>
+    </div>
+
+</div>
+<!-- Call To Action Section -->
+<section class="cta-section mt-5">
+
+    <h3 class="text-center fw-bold mb-3">
+        Continue Making a Difference
+    </h3>
+
+    <p class="text-center text-muted mb-5">
+        Your support doesn't have to stop here. Donate again or share this
+        cause with your friends and family.
+    </p>
+
+    <div class="text-center">
+
+        <a href="{% url 'donate' %}" class="btn donate-again-btn me-3">
+            Donate Again
+        </a>
+
+        <a href="#" class="btn share-btn">
+            Share This Cause
+        </a>
+
+    </div>
+
+</section>
+
+<!-- Stay Connected -->
+<section class="stay-connected mt-5">
+
+    <h3 class="fw-bold text-center mb-3">
+        Stay Connected
+    </h3>
+
+    <p class="text-center text-muted mb-4">
+        Join our community and stay updated on our latest projects,
+        success stories, and upcoming events.
+    </p>
+
+    <form class="row justify-content-center">
+
+        <div class="col-lg-5 col-md-8 mb-3">
+            <input type="email"
+                   class="form-control subscribe-input"
+                   placeholder="Enter your email">
+        </div>
+
+        <div class="col-auto">
+            <button type="submit" class="btn subscribe-btn">
+                Subscribe
+            </button>
+        </div>
+
+    </form>
+
+   <div class="text-center mt-4">
+    <a href="{% url 'volunteer' %}" class="btn volunteer-btn">
+        Become a Volunteer
+    </a>
+    </div>
+
+</section>
+{% endblock %}
